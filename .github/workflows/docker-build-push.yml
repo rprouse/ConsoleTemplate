@@ -1,4 +1,4 @@
-﻿name: 🐋 Build and Push Docker Image
+name: 🐋 Build and Push Docker Image
 
 on:
   push:
@@ -40,7 +40,7 @@ jobs:
 
       - name: 🔍 Extract metadata (tags, labels) for Docker
         id: meta
-        uses: docker/metadata-action@v5
+        uses: docker/metadata-action@v6
         with:
           images: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}
           tags: |
